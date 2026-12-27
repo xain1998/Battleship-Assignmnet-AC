@@ -1,0 +1,12 @@
+[project]
+name = "battleship-he"
+version = "1.0.0"
+description = "Two-player homomorphic (Paillier) Battleship"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = ["phe==1.5.0"]
+
+# This is an application, not a library, so uv should install the dependencies
+# but not try to build/install the project itself.
+[tool.uv]
+package = false
